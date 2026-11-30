@@ -99,7 +99,7 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 <!-- OSS_PRS:START -->
 <!-- This section is auto-updated daily by .github/workflows/update-readme.yml -->
 
-**16 pull requests merged upstream**, 1 in review, across 7 projects.
+**18 pull requests merged upstream**, 9 in review, across 17 projects.
 
 | Project | What it is | Merged | In review |
 |---|---|:--:|:--:|
@@ -107,9 +107,19 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 | **[huberdiere-site](https://github.com/La-Huberdiere/huberdiere-site)** | — | 4 | — |
 | **[one_second_diary](https://github.com/KyleKun/one_second_diary)** | Minimalist video diary, one second a day | 3 | — |
 | **[Cap](https://github.com/CapSoftware/Cap)** | Open source Loom alternative | 2 | 1 |
+| **[Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)** | — | 1 | — |
+| **[where-to-submit-your-startup](https://github.com/mmmmingos/where-to-submit-your-startup)** | — | 1 | — |
 | **[yakb](https://github.com/Its-Just-Nans/yakb)** | — | 1 | — |
 | **[motis](https://github.com/motis-project/motis)** | Multimodal routing and map tiles engine | 1 | — |
 | **[decluttarr](https://github.com/ManiMatter/decluttarr)** | Download queue cleaner for the \*arr stack | 1 | — |
+| **[awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers)** | — | 0 | 1 |
+| **[mcp-registry](https://github.com/docker/mcp-registry)** | — | 0 | 1 |
+| **[llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)** | — | 0 | 1 |
+| **[awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers)** | — | 0 | 1 |
+| **[startup-launch-platforms](https://github.com/Praneetbrar/startup-launch-platforms)** | — | 0 | 1 |
+| **[awesome-product-launch-platforms](https://github.com/toofast1/awesome-product-launch-platforms)** | — | 0 | 1 |
+| **[PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup)** | — | 0 | 1 |
+| **[awesome-saas-directories](https://github.com/theshubh77/awesome-saas-directories)** | — | 0 | 1 |
 
 <details>
 <summary><b>Every pull request, most recent first</b></summary>
@@ -140,6 +150,14 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 - **[#1889](https://github.com/CapSoftware/Cap/pull/1889)** — feat(dashboard): allow starting a new recording from inside a folder · ✅ *merged*
 - **[#1888](https://github.com/CapSoftware/Cap/pull/1888)** — fix(dashboard): bypass Rive in folder create/subfolder dialogs · ✅ *merged*
 
+**[SecretiveShell/Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)**
+
+- **[#550](https://github.com/SecretiveShell/Awesome-llms-txt/pull/550)** — Add www.saasradar.fr to the llms.txt list · ✅ *merged*
+
+**[mmmmingos/where-to-submit-your-startup](https://github.com/mmmmingos/where-to-submit-your-startup)**
+
+- **[#230](https://github.com/mmmmingos/where-to-submit-your-startup/pull/230)** — Add SaaS Radar · ✅ *merged*
+
 **[Its-Just-Nans/yakb](https://github.com/Its-Just-Nans/yakb)**
 
 - **[#2](https://github.com/Its-Just-Nans/yakb/pull/2)** — Boat: add an open-source mock exam site for the permis côtier · ✅ *merged*
@@ -151,6 +169,38 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 **[ManiMatter/decluttarr](https://github.com/ManiMatter/decluttarr)**
 
 - **[#364](https://github.com/ManiMatter/decluttarr/pull/364)** — feat(remove_metadata_missing): detect stuck metadata for non-qBittorrent clients (opt-in) · ✅ *merged*
+
+**[jaw9c/awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers)**
+
+- **[#3042](https://github.com/jaw9c/awesome-remote-mcp-servers/pull/3042)** — Add SaaS Radar remote MCP server · 🔵 *in review*
+
+**[docker/mcp-registry](https://github.com/docker/mcp-registry)**
+
+- **[#7933](https://github.com/docker/mcp-registry/pull/7933)** — Add SaaS Radar remote MCP server · 🔵 *in review*
+
+**[thedaviddias/llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)**
+
+- **[#2810](https://github.com/thedaviddias/llms-txt-hub/pull/2810)** — feat(content): add SaaS Radar · 🔵 *in review*
+
+**[punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers)**
+
+- **[#6497](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/6497)** — Add SaaS Radar · 🔵 *in review*
+
+**[Praneetbrar/startup-launch-platforms](https://github.com/Praneetbrar/startup-launch-platforms)**
+
+- **[#65](https://github.com/Praneetbrar/startup-launch-platforms/pull/65)** — Add SaaS Radar · 🔵 *in review*
+
+**[toofast1/awesome-product-launch-platforms](https://github.com/toofast1/awesome-product-launch-platforms)**
+
+- **[#20](https://github.com/toofast1/awesome-product-launch-platforms/pull/20)** — Add SaaS Radar · 🔵 *in review*
+
+**[mmccaff/PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup)**
+
+- **[#241](https://github.com/mmccaff/PlacesToPostYourStartup/pull/241)** — Add SaaS Radar · 🔵 *in review*
+
+**[theshubh77/awesome-saas-directories](https://github.com/theshubh77/awesome-saas-directories)**
+
+- **[#217](https://github.com/theshubh77/awesome-saas-directories/pull/217)** — Add SaaS Radar · 🔵 *in review*
 
 </details>
 <!-- OSS_PRS:END -->
