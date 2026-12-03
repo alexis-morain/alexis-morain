@@ -99,7 +99,7 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 <!-- OSS_PRS:START -->
 <!-- This section is auto-updated daily by .github/workflows/update-readme.yml -->
 
-**18 pull requests merged upstream**, 9 in review, across 17 projects.
+**18 pull requests merged upstream**, 8 in review, across 16 projects.
 
 | Project | What it is | Merged | In review |
 |---|---|:--:|:--:|
@@ -119,7 +119,6 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 | **[startup-launch-platforms](https://github.com/Praneetbrar/startup-launch-platforms)** | — | 0 | 1 |
 | **[awesome-product-launch-platforms](https://github.com/toofast1/awesome-product-launch-platforms)** | — | 0 | 1 |
 | **[PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup)** | — | 0 | 1 |
-| **[awesome-saas-directories](https://github.com/theshubh77/awesome-saas-directories)** | — | 0 | 1 |
 
 <details>
 <summary><b>Every pull request, most recent first</b></summary>
@@ -197,10 +196,6 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 **[mmccaff/PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup)**
 
 - **[#241](https://github.com/mmccaff/PlacesToPostYourStartup/pull/241)** — Add SaaS Radar · 🔵 *in review*
-
-**[theshubh77/awesome-saas-directories](https://github.com/theshubh77/awesome-saas-directories)**
-
-- **[#217](https://github.com/theshubh77/awesome-saas-directories/pull/217)** — Add SaaS Radar · 🔵 *in review*
 
 </details>
 <!-- OSS_PRS:END -->
