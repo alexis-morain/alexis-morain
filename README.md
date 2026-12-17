@@ -99,11 +99,11 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 <!-- OSS_PRS:START -->
 <!-- This section is auto-updated daily by .github/workflows/update-readme.yml -->
 
-**14 pull requests merged upstream**, 7 in review, across 14 projects.
+**14 pull requests merged upstream**, 7 in review, across 13 projects.
 
 | Project | What it is | Merged | In review |
 |---|---|:--:|:--:|
-| **[octo-fiesta](https://github.com/V1ck3s/octo-fiesta)** | Subsonic proxy that merges several music sources | 4 | — |
+| **[octo-fiesta](https://github.com/V1ck3s/octo-fiesta)** | Subsonic proxy that merges several music sources | 4 | 1 |
 | **[one_second_diary](https://github.com/KyleKun/one_second_diary)** | Minimalist video diary, one second a day | 3 | — |
 | **[Cap](https://github.com/CapSoftware/Cap)** | Open source Loom alternative | 2 | 1 |
 | **[Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)** | — | 1 | — |
@@ -111,7 +111,6 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 | **[yakb](https://github.com/Its-Just-Nans/yakb)** | — | 1 | — |
 | **[motis](https://github.com/motis-project/motis)** | Multimodal routing and map tiles engine | 1 | — |
 | **[decluttarr](https://github.com/ManiMatter/decluttarr)** | Download queue cleaner for the \*arr stack | 1 | — |
-| **[mcp-registry](https://github.com/docker/mcp-registry)** | — | 0 | 1 |
 | **[llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)** | — | 0 | 1 |
 | **[awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers)** | — | 0 | 1 |
 | **[startup-launch-platforms](https://github.com/Praneetbrar/startup-launch-platforms)** | — | 0 | 1 |
@@ -123,10 +122,11 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 
 **[V1ck3s/octo-fiesta](https://github.com/V1ck3s/octo-fiesta)**
 
+- **[#388](https://github.com/V1ck3s/octo-fiesta/pull/388)** — fix(youtube): renew the visitor when YouTube rejects it · 🔵 *in review*
 - **[#314](https://github.com/V1ck3s/octo-fiesta/pull/314)** — fix(subsonic): drop irrelevant provider playlists from search3 · ✅ *merged*
 - **[#312](https://github.com/V1ck3s/octo-fiesta/pull/312)** — feat(subsonic): merge provider catalogue into getTopSongs · ✅ *merged*
 - **[#267](https://github.com/V1ck3s/octo-fiesta/pull/267)** — feat(lyrics): synced lyrics for external tracks via LRCLIB · ✅ *merged*
-- **[#265](https://github.com/V1ck3s/octo-fiesta/pull/265)** — feat(qobuz): support custom App ID/secret for tokens not issued by the web player · ✅ *merged*
+- *…and 1 more on [octo-fiesta](https://github.com/V1ck3s/octo-fiesta/pulls?q=is%3Apr+author%3Aalexis-morain)*
 
 **[KyleKun/one_second_diary](https://github.com/KyleKun/one_second_diary)**
 
@@ -159,10 +159,6 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 **[ManiMatter/decluttarr](https://github.com/ManiMatter/decluttarr)**
 
 - **[#364](https://github.com/ManiMatter/decluttarr/pull/364)** — feat(remove_metadata_missing): detect stuck metadata for non-qBittorrent clients (opt-in) · ✅ *merged*
-
-**[docker/mcp-registry](https://github.com/docker/mcp-registry)**
-
-- **[#7933](https://github.com/docker/mcp-registry/pull/7933)** — Add SaaS Radar remote MCP server · 🔵 *in review*
 
 **[thedaviddias/llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)**
 
