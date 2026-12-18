@@ -99,7 +99,7 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 <!-- OSS_PRS:START -->
 <!-- This section is auto-updated daily by .github/workflows/update-readme.yml -->
 
-**14 pull requests merged upstream**, 7 in review, across 13 projects.
+**14 pull requests merged upstream**, 10 in review, across 14 projects.
 
 | Project | What it is | Merged | In review |
 |---|---|:--:|:--:|
@@ -111,6 +111,7 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 | **[yakb](https://github.com/Its-Just-Nans/yakb)** | — | 1 | — |
 | **[motis](https://github.com/motis-project/motis)** | Multimodal routing and map tiles engine | 1 | — |
 | **[decluttarr](https://github.com/ManiMatter/decluttarr)** | Download queue cleaner for the \*arr stack | 1 | — |
+| **[libroubli](https://github.com/gridboy/libroubli)** | — | 0 | 3 |
 | **[llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)** | — | 0 | 1 |
 | **[awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers)** | — | 0 | 1 |
 | **[startup-launch-platforms](https://github.com/Praneetbrar/startup-launch-platforms)** | — | 0 | 1 |
@@ -159,6 +160,12 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 **[ManiMatter/decluttarr](https://github.com/ManiMatter/decluttarr)**
 
 - **[#364](https://github.com/ManiMatter/decluttarr/pull/364)** — feat(remove_metadata_missing): detect stuck metadata for non-qBittorrent clients (opt-in) · ✅ *merged*
+
+**[gridboy/libroubli](https://github.com/gridboy/libroubli)**
+
+- **[#18](https://github.com/gridboy/libroubli/pull/18)** — fix(registre): remplacer les adresses qui rebondissent · 🔵 *in review*
+- **[#16](https://github.com/gridboy/libroubli/pull/16)** — feat(marquer): accepter la référence de la lettre · 🔵 *in review*
+- **[#15](https://github.com/gridboy/libroubli/pull/15)** — fix(init): redemander une réponse invalide au lieu d'échouer à la fin · 🔵 *in review*
 
 **[thedaviddias/llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)**
 
