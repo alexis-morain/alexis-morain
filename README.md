@@ -99,11 +99,12 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 <!-- OSS_PRS:START -->
 <!-- This section is auto-updated daily by .github/workflows/update-readme.yml -->
 
-**14 pull requests merged upstream**, 10 in review, across 14 projects.
+**17 pull requests merged upstream**, 7 in review, across 14 projects.
 
 | Project | What it is | Merged | In review |
 |---|---|:--:|:--:|
 | **[octo-fiesta](https://github.com/V1ck3s/octo-fiesta)** | Subsonic proxy that merges several music sources | 4 | 1 |
+| **[libroubli](https://github.com/gridboy/libroubli)** | — | 3 | — |
 | **[one_second_diary](https://github.com/KyleKun/one_second_diary)** | Minimalist video diary, one second a day | 3 | — |
 | **[Cap](https://github.com/CapSoftware/Cap)** | Open source Loom alternative | 2 | 1 |
 | **[Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)** | — | 1 | — |
@@ -111,7 +112,6 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 | **[yakb](https://github.com/Its-Just-Nans/yakb)** | — | 1 | — |
 | **[motis](https://github.com/motis-project/motis)** | Multimodal routing and map tiles engine | 1 | — |
 | **[decluttarr](https://github.com/ManiMatter/decluttarr)** | Download queue cleaner for the \*arr stack | 1 | — |
-| **[libroubli](https://github.com/gridboy/libroubli)** | — | 0 | 3 |
 | **[llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)** | — | 0 | 1 |
 | **[awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers)** | — | 0 | 1 |
 | **[startup-launch-platforms](https://github.com/Praneetbrar/startup-launch-platforms)** | — | 0 | 1 |
@@ -128,6 +128,12 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 - **[#312](https://github.com/V1ck3s/octo-fiesta/pull/312)** — feat(subsonic): merge provider catalogue into getTopSongs · ✅ *merged*
 - **[#267](https://github.com/V1ck3s/octo-fiesta/pull/267)** — feat(lyrics): synced lyrics for external tracks via LRCLIB · ✅ *merged*
 - *…and 1 more on [octo-fiesta](https://github.com/V1ck3s/octo-fiesta/pulls?q=is%3Apr+author%3Aalexis-morain)*
+
+**[gridboy/libroubli](https://github.com/gridboy/libroubli)**
+
+- **[#18](https://github.com/gridboy/libroubli/pull/18)** — fix(registre): remplacer les adresses qui rebondissent · ✅ *merged*
+- **[#16](https://github.com/gridboy/libroubli/pull/16)** — feat(marquer): accepter la référence de la lettre · ✅ *merged*
+- **[#15](https://github.com/gridboy/libroubli/pull/15)** — fix(init): redemander une réponse invalide au lieu d'échouer à la fin · ✅ *merged*
 
 **[KyleKun/one_second_diary](https://github.com/KyleKun/one_second_diary)**
 
@@ -160,12 +166,6 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 **[ManiMatter/decluttarr](https://github.com/ManiMatter/decluttarr)**
 
 - **[#364](https://github.com/ManiMatter/decluttarr/pull/364)** — feat(remove_metadata_missing): detect stuck metadata for non-qBittorrent clients (opt-in) · ✅ *merged*
-
-**[gridboy/libroubli](https://github.com/gridboy/libroubli)**
-
-- **[#18](https://github.com/gridboy/libroubli/pull/18)** — fix(registre): remplacer les adresses qui rebondissent · 🔵 *in review*
-- **[#16](https://github.com/gridboy/libroubli/pull/16)** — feat(marquer): accepter la référence de la lettre · 🔵 *in review*
-- **[#15](https://github.com/gridboy/libroubli/pull/15)** — fix(init): redemander une réponse invalide au lieu d'échouer à la fin · 🔵 *in review*
 
 **[thedaviddias/llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)**
 
