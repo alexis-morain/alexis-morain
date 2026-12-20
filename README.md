@@ -99,11 +99,11 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 <!-- OSS_PRS:START -->
 <!-- This section is auto-updated daily by .github/workflows/update-readme.yml -->
 
-**17 pull requests merged upstream**, 7 in review, across 14 projects.
+**18 pull requests merged upstream**, 6 in review, across 14 projects.
 
 | Project | What it is | Merged | In review |
 |---|---|:--:|:--:|
-| **[octo-fiesta](https://github.com/V1ck3s/octo-fiesta)** | Subsonic proxy that merges several music sources | 4 | 1 |
+| **[octo-fiesta](https://github.com/V1ck3s/octo-fiesta)** | Subsonic proxy that merges several music sources | 5 | — |
 | **[libroubli](https://github.com/gridboy/libroubli)** | — | 3 | — |
 | **[one_second_diary](https://github.com/KyleKun/one_second_diary)** | Minimalist video diary, one second a day | 3 | — |
 | **[Cap](https://github.com/CapSoftware/Cap)** | Open source Loom alternative | 2 | 1 |
@@ -123,7 +123,7 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 
 **[V1ck3s/octo-fiesta](https://github.com/V1ck3s/octo-fiesta)**
 
-- **[#388](https://github.com/V1ck3s/octo-fiesta/pull/388)** — fix(youtube): renew the visitor when YouTube rejects it · 🔵 *in review*
+- **[#388](https://github.com/V1ck3s/octo-fiesta/pull/388)** — fix(youtube): renew the visitor when YouTube rejects it · ✅ *merged*
 - **[#314](https://github.com/V1ck3s/octo-fiesta/pull/314)** — fix(subsonic): drop irrelevant provider playlists from search3 · ✅ *merged*
 - **[#312](https://github.com/V1ck3s/octo-fiesta/pull/312)** — feat(subsonic): merge provider catalogue into getTopSongs · ✅ *merged*
 - **[#267](https://github.com/V1ck3s/octo-fiesta/pull/267)** — feat(lyrics): synced lyrics for external tracks via LRCLIB · ✅ *merged*
