@@ -99,7 +99,7 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 <!-- OSS_PRS:START -->
 <!-- This section is auto-updated daily by .github/workflows/update-readme.yml -->
 
-**18 pull requests merged upstream**, 6 in review, across 14 projects.
+**18 pull requests merged upstream**, 10 in review, across 17 projects.
 
 | Project | What it is | Merged | In review |
 |---|---|:--:|:--:|
@@ -112,6 +112,9 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 | **[yakb](https://github.com/Its-Just-Nans/yakb)** | — | 1 | — |
 | **[motis](https://github.com/motis-project/motis)** | Multimodal routing and map tiles engine | 1 | — |
 | **[decluttarr](https://github.com/ManiMatter/decluttarr)** | Download queue cleaner for the \*arr stack | 1 | — |
+| **[openGym](https://github.com/DuarteSantos8/openGym)** | — | 0 | 2 |
+| **[open-seo](https://github.com/every-app/open-seo)** | — | 0 | 1 |
+| **[openNutrition](https://github.com/DuarteSantos8/openNutrition)** | — | 0 | 1 |
 | **[llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)** | — | 0 | 1 |
 | **[awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers)** | — | 0 | 1 |
 | **[startup-launch-platforms](https://github.com/Praneetbrar/startup-launch-platforms)** | — | 0 | 1 |
@@ -166,6 +169,19 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 **[ManiMatter/decluttarr](https://github.com/ManiMatter/decluttarr)**
 
 - **[#364](https://github.com/ManiMatter/decluttarr/pull/364)** — feat(remove_metadata_missing): detect stuck metadata for non-qBittorrent clients (opt-in) · ✅ *merged*
+
+**[DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym)**
+
+- **[#2214](https://github.com/DuarteSantos8/openGym/pull/2214)** — Coach: keep the text of a streamed answer sent as content parts (Mistral reasoning models) · 🔵 *in review*
+- **[#2213](https://github.com/DuarteSantos8/openGym/pull/2213)** — mcp: warm the state.js import so the first state test does not time out on a slow CPU · 🔵 *in review*
+
+**[every-app/open-seo](https://github.com/every-app/open-seo)**
+
+- **[#715](https://github.com/every-app/open-seo/pull/715)** — Connect a self-hosted Umami, Plausible or PostHog from the Docker edition · 🔵 *in review*
+
+**[DuarteSantos8/openNutrition](https://github.com/DuarteSantos8/openNutrition)**
+
+- **[#157](https://github.com/DuarteSantos8/openNutrition/pull/157)** — Photo analysis: read an OpenAI-compatible answer sent as a list of parts (Mistral reasoning models) · 🔵 *in review*
 
 **[thedaviddias/llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)**
 
