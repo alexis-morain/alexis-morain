@@ -99,7 +99,7 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 <!-- OSS_PRS:START -->
 <!-- This section is auto-updated daily by .github/workflows/update-readme.yml -->
 
-**18 pull requests merged upstream**, 10 in review, across 17 projects.
+**19 pull requests merged upstream**, 22 in review, across 18 projects.
 
 | Project | What it is | Merged | In review |
 |---|---|:--:|:--:|
@@ -107,6 +107,7 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 | **[libroubli](https://github.com/gridboy/libroubli)** | — | 3 | — |
 | **[one_second_diary](https://github.com/KyleKun/one_second_diary)** | Minimalist video diary, one second a day | 3 | — |
 | **[Cap](https://github.com/CapSoftware/Cap)** | Open source Loom alternative | 2 | 1 |
+| **[nemos-desktop](https://github.com/nemos-suite/nemos-desktop)** | — | 1 | 12 |
 | **[Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)** | — | 1 | — |
 | **[where-to-submit-your-startup](https://github.com/mmmmingos/where-to-submit-your-startup)** | — | 1 | — |
 | **[yakb](https://github.com/Its-Just-Nans/yakb)** | — | 1 | — |
@@ -149,6 +150,14 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 - **[#3693](https://github.com/CapSoftware/Cap/pull/3693)** — ci: publish versioned self-hosting images for each stable release · 🔵 *in review*
 - **[#1889](https://github.com/CapSoftware/Cap/pull/1889)** — feat(dashboard): allow starting a new recording from inside a folder · ✅ *merged*
 - **[#1888](https://github.com/CapSoftware/Cap/pull/1888)** — fix(dashboard): bypass Rive in folder create/subfolder dialogs · ✅ *merged*
+
+**[nemos-suite/nemos-desktop](https://github.com/nemos-suite/nemos-desktop)**
+
+- **[#679](https://github.com/nemos-suite/nemos-desktop/pull/679)** — perf(chat): Claude (abonnement) répond par le protocole de l'Agent SDK · 🔵 *in review*
+- **[#677](https://github.com/nemos-suite/nemos-desktop/pull/677)** — feat(meetings): créer les tâches d'une réunion dans Todoist ou Things · 🔵 *in review*
+- **[#676](https://github.com/nemos-suite/nemos-desktop/pull/676)** — feat(meetings): importer un fichier audio comme note transcrite · 🔵 *in review*
+- **[#675](https://github.com/nemos-suite/nemos-desktop/pull/675)** — fix(dialogue): read the server's agenda in the turn context · 🔵 *in review*
+- *…and 9 more on [nemos-desktop](https://github.com/nemos-suite/nemos-desktop/pulls?q=is%3Apr+author%3Aalexis-morain)*
 
 **[SecretiveShell/Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)**
 
