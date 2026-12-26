@@ -99,22 +99,22 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 <!-- OSS_PRS:START -->
 <!-- This section is auto-updated daily by .github/workflows/update-readme.yml -->
 
-**33 pull requests merged upstream**, 11 in review, across 19 projects.
+**34 pull requests merged upstream**, 33 in review, across 19 projects.
 
 | Project | What it is | Merged | In review |
 |---|---|:--:|:--:|
-| **[nemos-desktop](https://github.com/nemos-suite/nemos-desktop)** | — | 15 | — |
+| **[nemos-desktop](https://github.com/nemos-suite/nemos-desktop)** | — | 15 | 23 |
 | **[octo-fiesta](https://github.com/V1ck3s/octo-fiesta)** | Subsonic proxy that merges several music sources | 5 | — |
 | **[libroubli](https://github.com/gridboy/libroubli)** | — | 3 | — |
 | **[one_second_diary](https://github.com/KyleKun/one_second_diary)** | Minimalist video diary, one second a day | 3 | — |
 | **[Cap](https://github.com/CapSoftware/Cap)** | Open source Loom alternative | 2 | 1 |
+| **[tesserae](https://github.com/dmellok/tesserae)** | — | 1 | — |
 | **[Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)** | — | 1 | — |
 | **[where-to-submit-your-startup](https://github.com/mmmmingos/where-to-submit-your-startup)** | — | 1 | — |
 | **[yakb](https://github.com/Its-Just-Nans/yakb)** | — | 1 | — |
 | **[motis](https://github.com/motis-project/motis)** | Multimodal routing and map tiles engine | 1 | — |
 | **[decluttarr](https://github.com/ManiMatter/decluttarr)** | Download queue cleaner for the \*arr stack | 1 | — |
 | **[openGym](https://github.com/DuarteSantos8/openGym)** | — | 0 | 2 |
-| **[tesserae](https://github.com/dmellok/tesserae)** | — | 0 | 1 |
 | **[open-seo](https://github.com/every-app/open-seo)** | — | 0 | 1 |
 | **[openNutrition](https://github.com/DuarteSantos8/openNutrition)** | — | 0 | 1 |
 | **[llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)** | — | 0 | 1 |
@@ -128,11 +128,11 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 
 **[nemos-suite/nemos-desktop](https://github.com/nemos-suite/nemos-desktop)**
 
-- **[#682](https://github.com/nemos-suite/nemos-desktop/pull/682)** — perf(settings): ne plus recompiler les motifs à chaque lecture des réglages · ✅ *merged*
-- **[#680](https://github.com/nemos-suite/nemos-desktop/pull/680)** — feat(bench): npm run bench, des mesures de latence à refaire soi-même · ✅ *merged*
-- **[#679](https://github.com/nemos-suite/nemos-desktop/pull/679)** — perf(chat): Claude (abonnement) répond par le protocole de l'Agent SDK · ✅ *merged*
-- **[#677](https://github.com/nemos-suite/nemos-desktop/pull/677)** — feat(meetings): créer les tâches d'une réunion dans Todoist ou Things · ✅ *merged*
-- *…and 11 more on [nemos-desktop](https://github.com/nemos-suite/nemos-desktop/pulls?q=is%3Apr+author%3Aalexis-morain)*
+- **[#842](https://github.com/nemos-suite/nemos-desktop/pull/842)** — Réunion : un enregistreur muet s'arrête avec l'enregistrement (Mac, Linux) · 🔵 *in review*
+- **[#840](https://github.com/nemos-suite/nemos-desktop/pull/840)** — Réunion : l'arrêt d'un enregistrement n'efface plus sa fin ni son dernier morceau · 🔵 *in review*
+- **[#837](https://github.com/nemos-suite/nemos-desktop/pull/837)** — Réunion sur Mac : le micro ne se tait plus quand son entrée change · 🔵 *in review*
+- **[#836](https://github.com/nemos-suite/nemos-desktop/pull/836)** — Réunion : le premier morceau audio ne fige plus le serveur · 🔵 *in review*
+- *…and 34 more on [nemos-desktop](https://github.com/nemos-suite/nemos-desktop/pulls?q=is%3Apr+author%3Aalexis-morain)*
 
 **[V1ck3s/octo-fiesta](https://github.com/V1ck3s/octo-fiesta)**
 
@@ -160,6 +160,10 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 - **[#1889](https://github.com/CapSoftware/Cap/pull/1889)** — feat(dashboard): allow starting a new recording from inside a folder · ✅ *merged*
 - **[#1888](https://github.com/CapSoftware/Cap/pull/1888)** — fix(dashboard): bypass Rive in folder create/subfolder dialogs · ✅ *merged*
 
+**[dmellok/tesserae](https://github.com/dmellok/tesserae)**
+
+- **[#807](https://github.com/dmellok/tesserae/pull/807)** — feat(trmnl): a button press goes on to the next dashboard · ✅ *merged*
+
 **[SecretiveShell/Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)**
 
 - **[#550](https://github.com/SecretiveShell/Awesome-llms-txt/pull/550)** — Add www.saasradar.fr to the llms.txt list · ✅ *merged*
@@ -184,10 +188,6 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 
 - **[#2214](https://github.com/DuarteSantos8/openGym/pull/2214)** — Coach: keep the text of a streamed answer sent as content parts (Mistral reasoning models) · 🔵 *in review*
 - **[#2213](https://github.com/DuarteSantos8/openGym/pull/2213)** — mcp: warm the state.js import so the first state test does not time out on a slow CPU · 🔵 *in review*
-
-**[dmellok/tesserae](https://github.com/dmellok/tesserae)**
-
-- **[#807](https://github.com/dmellok/tesserae/pull/807)** — feat(trmnl): a button press goes on to the next dashboard · 🔵 *in review*
 
 **[every-app/open-seo](https://github.com/every-app/open-seo)**
 
