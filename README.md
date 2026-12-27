@@ -99,15 +99,14 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 <!-- OSS_PRS:START -->
 <!-- This section is auto-updated daily by .github/workflows/update-readme.yml -->
 
-**34 pull requests merged upstream**, 33 in review, across 19 projects.
+**32 pull requests merged upstream**, 34 in review, across 18 projects.
 
 | Project | What it is | Merged | In review |
 |---|---|:--:|:--:|
-| **[nemos-desktop](https://github.com/nemos-suite/nemos-desktop)** | — | 15 | 23 |
+| **[nemos-desktop](https://github.com/nemos-suite/nemos-desktop)** | — | 15 | 25 |
 | **[octo-fiesta](https://github.com/V1ck3s/octo-fiesta)** | Subsonic proxy that merges several music sources | 5 | — |
 | **[libroubli](https://github.com/gridboy/libroubli)** | — | 3 | — |
 | **[one_second_diary](https://github.com/KyleKun/one_second_diary)** | Minimalist video diary, one second a day | 3 | — |
-| **[Cap](https://github.com/CapSoftware/Cap)** | Open source Loom alternative | 2 | 1 |
 | **[tesserae](https://github.com/dmellok/tesserae)** | — | 1 | — |
 | **[Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)** | — | 1 | — |
 | **[where-to-submit-your-startup](https://github.com/mmmmingos/where-to-submit-your-startup)** | — | 1 | — |
@@ -117,22 +116,22 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 | **[openGym](https://github.com/DuarteSantos8/openGym)** | — | 0 | 2 |
 | **[open-seo](https://github.com/every-app/open-seo)** | — | 0 | 1 |
 | **[openNutrition](https://github.com/DuarteSantos8/openNutrition)** | — | 0 | 1 |
-| **[llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)** | — | 0 | 1 |
 | **[awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers)** | — | 0 | 1 |
 | **[startup-launch-platforms](https://github.com/Praneetbrar/startup-launch-platforms)** | — | 0 | 1 |
 | **[awesome-product-launch-platforms](https://github.com/toofast1/awesome-product-launch-platforms)** | — | 0 | 1 |
 | **[PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup)** | — | 0 | 1 |
+| **[Cap](https://github.com/CapSoftware/Cap)** | Open source Loom alternative | 0 | 1 |
 
 <details>
 <summary><b>Every pull request, most recent first</b></summary>
 
 **[nemos-suite/nemos-desktop](https://github.com/nemos-suite/nemos-desktop)**
 
+- **[#848](https://github.com/nemos-suite/nemos-desktop/pull/848)** — Dialogue sur Mac : le bouton « écran » dit quelle autorisation manque · 🔵 *in review*
+- **[#844](https://github.com/nemos-suite/nemos-desktop/pull/844)** — Dialogue sur Mac : le bouton de la caméra ne fait plus quitter l'app · 🔵 *in review*
 - **[#842](https://github.com/nemos-suite/nemos-desktop/pull/842)** — Réunion : un enregistreur muet s'arrête avec l'enregistrement (Mac, Linux) · 🔵 *in review*
-- **[#840](https://github.com/nemos-suite/nemos-desktop/pull/840)** — Réunion : l'arrêt d'un enregistrement n'efface plus sa fin ni son dernier morceau · 🔵 *in review*
-- **[#837](https://github.com/nemos-suite/nemos-desktop/pull/837)** — Réunion sur Mac : le micro ne se tait plus quand son entrée change · 🔵 *in review*
-- **[#836](https://github.com/nemos-suite/nemos-desktop/pull/836)** — Réunion : le premier morceau audio ne fige plus le serveur · 🔵 *in review*
-- *…and 34 more on [nemos-desktop](https://github.com/nemos-suite/nemos-desktop/pulls?q=is%3Apr+author%3Aalexis-morain)*
+- **[#840](https://github.com/nemos-suite/nemos-desktop/pull/840)** — Réunion : la fin d'un enregistrement et son dernier morceau ne s'effacent plus l'un l'autre · 🔵 *in review*
+- *…and 36 more on [nemos-desktop](https://github.com/nemos-suite/nemos-desktop/pulls?q=is%3Apr+author%3Aalexis-morain)*
 
 **[V1ck3s/octo-fiesta](https://github.com/V1ck3s/octo-fiesta)**
 
@@ -153,12 +152,6 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 - **[#155](https://github.com/KyleKun/one_second_diary/pull/155)** — docs: fix the MediaGallery.save contract, and record the iOS device status · ✅ *merged*
 - **[#153](https://github.com/KyleKun/one_second_diary/pull/153)** — fix(ios): two device-blocking crashes, and main compiles again · ✅ *merged*
 - **[#152](https://github.com/KyleKun/one_second_diary/pull/152)** — feat(ios): make the app run on iOS · ✅ *merged*
-
-**[CapSoftware/Cap](https://github.com/CapSoftware/Cap)**
-
-- **[#3693](https://github.com/CapSoftware/Cap/pull/3693)** — ci: publish versioned self-hosting images for each stable release · 🔵 *in review*
-- **[#1889](https://github.com/CapSoftware/Cap/pull/1889)** — feat(dashboard): allow starting a new recording from inside a folder · ✅ *merged*
-- **[#1888](https://github.com/CapSoftware/Cap/pull/1888)** — fix(dashboard): bypass Rive in folder create/subfolder dialogs · ✅ *merged*
 
 **[dmellok/tesserae](https://github.com/dmellok/tesserae)**
 
@@ -197,10 +190,6 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 
 - **[#157](https://github.com/DuarteSantos8/openNutrition/pull/157)** — Photo analysis: read an OpenAI-compatible answer sent as a list of parts (Mistral reasoning models) · 🔵 *in review*
 
-**[thedaviddias/llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)**
-
-- **[#2810](https://github.com/thedaviddias/llms-txt-hub/pull/2810)** — feat(content): add SaaS Radar · 🔵 *in review*
-
 **[punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers)**
 
 - **[#6497](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/6497)** — Add SaaS Radar · 🔵 *in review*
@@ -216,6 +205,10 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 **[mmccaff/PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup)**
 
 - **[#241](https://github.com/mmccaff/PlacesToPostYourStartup/pull/241)** — Add SaaS Radar · 🔵 *in review*
+
+**[CapSoftware/Cap](https://github.com/CapSoftware/Cap)**
+
+- **[#3693](https://github.com/CapSoftware/Cap/pull/3693)** — ci: publish versioned self-hosting images for each stable release · 🔵 *in review*
 
 </details>
 <!-- OSS_PRS:END -->
