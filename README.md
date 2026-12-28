@@ -99,23 +99,21 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 <!-- OSS_PRS:START -->
 <!-- This section is auto-updated daily by .github/workflows/update-readme.yml -->
 
-**32 pull requests merged upstream**, 34 in review, across 18 projects.
+**51 pull requests merged upstream**, 9 in review, across 16 projects.
 
 | Project | What it is | Merged | In review |
 |---|---|:--:|:--:|
-| **[nemos-desktop](https://github.com/nemos-suite/nemos-desktop)** | — | 15 | 25 |
-| **[octo-fiesta](https://github.com/V1ck3s/octo-fiesta)** | Subsonic proxy that merges several music sources | 5 | — |
+| **[nemos-desktop](https://github.com/nemos-suite/nemos-desktop)** | — | 40 | — |
+| **[octo-fiesta](https://github.com/V1ck3s/octo-fiesta)** | Subsonic proxy that merges several music sources | 3 | — |
 | **[libroubli](https://github.com/gridboy/libroubli)** | — | 3 | — |
-| **[one_second_diary](https://github.com/KyleKun/one_second_diary)** | Minimalist video diary, one second a day | 3 | — |
+| **[llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)** | — | 1 | — |
 | **[tesserae](https://github.com/dmellok/tesserae)** | — | 1 | — |
 | **[Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)** | — | 1 | — |
 | **[where-to-submit-your-startup](https://github.com/mmmmingos/where-to-submit-your-startup)** | — | 1 | — |
 | **[yakb](https://github.com/Its-Just-Nans/yakb)** | — | 1 | — |
-| **[motis](https://github.com/motis-project/motis)** | Multimodal routing and map tiles engine | 1 | — |
-| **[decluttarr](https://github.com/ManiMatter/decluttarr)** | Download queue cleaner for the \*arr stack | 1 | — |
 | **[openGym](https://github.com/DuarteSantos8/openGym)** | — | 0 | 2 |
-| **[open-seo](https://github.com/every-app/open-seo)** | — | 0 | 1 |
 | **[openNutrition](https://github.com/DuarteSantos8/openNutrition)** | — | 0 | 1 |
+| **[open-seo](https://github.com/every-app/open-seo)** | — | 0 | 1 |
 | **[awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers)** | — | 0 | 1 |
 | **[startup-launch-platforms](https://github.com/Praneetbrar/startup-launch-platforms)** | — | 0 | 1 |
 | **[awesome-product-launch-platforms](https://github.com/toofast1/awesome-product-launch-platforms)** | — | 0 | 1 |
@@ -127,10 +125,10 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 
 **[nemos-suite/nemos-desktop](https://github.com/nemos-suite/nemos-desktop)**
 
-- **[#848](https://github.com/nemos-suite/nemos-desktop/pull/848)** — Dialogue sur Mac : le bouton « écran » dit quelle autorisation manque · 🔵 *in review*
-- **[#844](https://github.com/nemos-suite/nemos-desktop/pull/844)** — Dialogue sur Mac : le bouton de la caméra ne fait plus quitter l'app · 🔵 *in review*
-- **[#842](https://github.com/nemos-suite/nemos-desktop/pull/842)** — Réunion : un enregistreur muet s'arrête avec l'enregistrement (Mac, Linux) · 🔵 *in review*
-- **[#840](https://github.com/nemos-suite/nemos-desktop/pull/840)** — Réunion : la fin d'un enregistrement et son dernier morceau ne s'effacent plus l'un l'autre · 🔵 *in review*
+- **[#848](https://github.com/nemos-suite/nemos-desktop/pull/848)** — Dialogue sur Mac : le bouton « écran » dit quelle autorisation manque · ✅ *merged*
+- **[#844](https://github.com/nemos-suite/nemos-desktop/pull/844)** — Dialogue sur Mac : le bouton de la caméra ne fait plus quitter l'app · ✅ *merged*
+- **[#842](https://github.com/nemos-suite/nemos-desktop/pull/842)** — Réunion : un enregistreur muet s'arrête avec l'enregistrement (Mac, Linux) · ✅ *merged*
+- **[#840](https://github.com/nemos-suite/nemos-desktop/pull/840)** — Réunion : la fin d'un enregistrement et son dernier morceau ne s'effacent plus l'un l'autre · ✅ *merged*
 - *…and 36 more on [nemos-desktop](https://github.com/nemos-suite/nemos-desktop/pulls?q=is%3Apr+author%3Aalexis-morain)*
 
 **[V1ck3s/octo-fiesta](https://github.com/V1ck3s/octo-fiesta)**
@@ -138,8 +136,6 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 - **[#388](https://github.com/V1ck3s/octo-fiesta/pull/388)** — fix(youtube): renew the visitor when YouTube rejects it · ✅ *merged*
 - **[#314](https://github.com/V1ck3s/octo-fiesta/pull/314)** — fix(subsonic): drop irrelevant provider playlists from search3 · ✅ *merged*
 - **[#312](https://github.com/V1ck3s/octo-fiesta/pull/312)** — feat(subsonic): merge provider catalogue into getTopSongs · ✅ *merged*
-- **[#267](https://github.com/V1ck3s/octo-fiesta/pull/267)** — feat(lyrics): synced lyrics for external tracks via LRCLIB · ✅ *merged*
-- *…and 1 more on [octo-fiesta](https://github.com/V1ck3s/octo-fiesta/pulls?q=is%3Apr+author%3Aalexis-morain)*
 
 **[gridboy/libroubli](https://github.com/gridboy/libroubli)**
 
@@ -147,11 +143,9 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 - **[#16](https://github.com/gridboy/libroubli/pull/16)** — feat(marquer): accepter la référence de la lettre · ✅ *merged*
 - **[#15](https://github.com/gridboy/libroubli/pull/15)** — fix(init): redemander une réponse invalide au lieu d'échouer à la fin · ✅ *merged*
 
-**[KyleKun/one_second_diary](https://github.com/KyleKun/one_second_diary)**
+**[thedaviddias/llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)**
 
-- **[#155](https://github.com/KyleKun/one_second_diary/pull/155)** — docs: fix the MediaGallery.save contract, and record the iOS device status · ✅ *merged*
-- **[#153](https://github.com/KyleKun/one_second_diary/pull/153)** — fix(ios): two device-blocking crashes, and main compiles again · ✅ *merged*
-- **[#152](https://github.com/KyleKun/one_second_diary/pull/152)** — feat(ios): make the app run on iOS · ✅ *merged*
+- **[#3839](https://github.com/thedaviddias/llms-txt-hub/pull/3839)** — feat(content): add SaaS Radar · ✅ *merged*
 
 **[dmellok/tesserae](https://github.com/dmellok/tesserae)**
 
@@ -169,26 +163,18 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 
 - **[#2](https://github.com/Its-Just-Nans/yakb/pull/2)** — Boat: add an open-source mock exam site for the permis côtier · ✅ *merged*
 
-**[motis-project/motis](https://github.com/motis-project/motis)**
-
-- **[#1579](https://github.com/motis-project/motis/pull/1579)** — gbfs: read num_docks_available, the conditionally required free dock count · ✅ *merged*
-
-**[ManiMatter/decluttarr](https://github.com/ManiMatter/decluttarr)**
-
-- **[#364](https://github.com/ManiMatter/decluttarr/pull/364)** — feat(remove_metadata_missing): detect stuck metadata for non-qBittorrent clients (opt-in) · ✅ *merged*
-
 **[DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym)**
 
 - **[#2214](https://github.com/DuarteSantos8/openGym/pull/2214)** — Coach: keep the text of a streamed answer sent as content parts (Mistral reasoning models) · 🔵 *in review*
 - **[#2213](https://github.com/DuarteSantos8/openGym/pull/2213)** — mcp: warm the state.js import so the first state test does not time out on a slow CPU · 🔵 *in review*
 
+**[DuarteSantos8/openNutrition](https://github.com/DuarteSantos8/openNutrition)**
+
+- **[#199](https://github.com/DuarteSantos8/openNutrition/pull/199)** — Recipes: a photo for each recipe · 🔵 *in review*
+
 **[every-app/open-seo](https://github.com/every-app/open-seo)**
 
 - **[#715](https://github.com/every-app/open-seo/pull/715)** — Connect a self-hosted Umami, Plausible or PostHog from the Docker edition · 🔵 *in review*
-
-**[DuarteSantos8/openNutrition](https://github.com/DuarteSantos8/openNutrition)**
-
-- **[#157](https://github.com/DuarteSantos8/openNutrition/pull/157)** — Photo analysis: read an OpenAI-compatible answer sent as a list of parts (Mistral reasoning models) · 🔵 *in review*
 
 **[punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers)**
 
