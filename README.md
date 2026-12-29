@@ -99,15 +99,15 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 <!-- OSS_PRS:START -->
 <!-- This section is auto-updated daily by .github/workflows/update-readme.yml -->
 
-**51 pull requests merged upstream**, 9 in review, across 16 projects.
+**49 pull requests merged upstream**, 26 in review, across 16 projects.
 
 | Project | What it is | Merged | In review |
 |---|---|:--:|:--:|
-| **[nemos-desktop](https://github.com/nemos-suite/nemos-desktop)** | — | 40 | — |
-| **[octo-fiesta](https://github.com/V1ck3s/octo-fiesta)** | Subsonic proxy that merges several music sources | 3 | — |
+| **[nemos-desktop](https://github.com/nemos-suite/nemos-desktop)** | — | 40 | 17 |
 | **[libroubli](https://github.com/gridboy/libroubli)** | — | 3 | — |
 | **[llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub)** | — | 1 | — |
 | **[tesserae](https://github.com/dmellok/tesserae)** | — | 1 | — |
+| **[octo-fiesta](https://github.com/V1ck3s/octo-fiesta)** | Subsonic proxy that merges several music sources | 1 | — |
 | **[Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)** | — | 1 | — |
 | **[where-to-submit-your-startup](https://github.com/mmmmingos/where-to-submit-your-startup)** | — | 1 | — |
 | **[yakb](https://github.com/Its-Just-Nans/yakb)** | — | 1 | — |
@@ -125,17 +125,11 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 
 **[nemos-suite/nemos-desktop](https://github.com/nemos-suite/nemos-desktop)**
 
-- **[#848](https://github.com/nemos-suite/nemos-desktop/pull/848)** — Dialogue sur Mac : le bouton « écran » dit quelle autorisation manque · ✅ *merged*
-- **[#844](https://github.com/nemos-suite/nemos-desktop/pull/844)** — Dialogue sur Mac : le bouton de la caméra ne fait plus quitter l'app · ✅ *merged*
-- **[#842](https://github.com/nemos-suite/nemos-desktop/pull/842)** — Réunion : un enregistreur muet s'arrête avec l'enregistrement (Mac, Linux) · ✅ *merged*
-- **[#840](https://github.com/nemos-suite/nemos-desktop/pull/840)** — Réunion : la fin d'un enregistrement et son dernier morceau ne s'effacent plus l'un l'autre · ✅ *merged*
-- *…and 36 more on [nemos-desktop](https://github.com/nemos-suite/nemos-desktop/pulls?q=is%3Apr+author%3Aalexis-morain)*
-
-**[V1ck3s/octo-fiesta](https://github.com/V1ck3s/octo-fiesta)**
-
-- **[#388](https://github.com/V1ck3s/octo-fiesta/pull/388)** — fix(youtube): renew the visitor when YouTube rejects it · ✅ *merged*
-- **[#314](https://github.com/V1ck3s/octo-fiesta/pull/314)** — fix(subsonic): drop irrelevant provider playlists from search3 · ✅ *merged*
-- **[#312](https://github.com/V1ck3s/octo-fiesta/pull/312)** — feat(subsonic): merge provider catalogue into getTopSongs · ✅ *merged*
+- **[#879](https://github.com/nemos-suite/nemos-desktop/pull/879)** — La bulle « Le saviez-vous ? » ne recouvre plus le panneau de gauche ni le micro · 🔵 *in review*
+- **[#878](https://github.com/nemos-suite/nemos-desktop/pull/878)** — Dictée : la garder sur le Mac, sans les serveurs d'Apple · 🔵 *in review*
+- **[#876](https://github.com/nemos-suite/nemos-desktop/pull/876)** — Dialogue : importer ses conversations de ChatGPT et Claude, conversation temporaire, savoir-faire par « / » · 🔵 *in review*
+- **[#875](https://github.com/nemos-suite/nemos-desktop/pull/875)** — Données : un fichier abîmé ou illisible n'est plus pris pour vide puis écrasé · 🔵 *in review*
+- *…and 53 more on [nemos-desktop](https://github.com/nemos-suite/nemos-desktop/pulls?q=is%3Apr+author%3Aalexis-morain)*
 
 **[gridboy/libroubli](https://github.com/gridboy/libroubli)**
 
@@ -150,6 +144,10 @@ I self-host a lot, so I hit the rough edges of these tools daily. When a fix is 
 **[dmellok/tesserae](https://github.com/dmellok/tesserae)**
 
 - **[#807](https://github.com/dmellok/tesserae/pull/807)** — feat(trmnl): a button press goes on to the next dashboard · ✅ *merged*
+
+**[V1ck3s/octo-fiesta](https://github.com/V1ck3s/octo-fiesta)**
+
+- **[#388](https://github.com/V1ck3s/octo-fiesta/pull/388)** — fix(youtube): renew the visitor when YouTube rejects it · ✅ *merged*
 
 **[SecretiveShell/Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)**
 
